@@ -1,5 +1,4 @@
 # Hi, I'm Hari Patel 👋
-
 **CS @ Drexel University · ML & Full-Stack · Philadelphia, PA**
 
 🟢 &nbsp;Open to **Summer 2026 Internships** — SWE / ML / AI
@@ -10,7 +9,7 @@
 
 Freshman CS student at Drexel building things at the intersection of ML and the web. I like understanding systems from the ground up — not just making them work, but knowing *why* they work.
 
-Currently building **DragonMates** (a Drexel matching platform) and **Market Pulse** (an LLM-augmented stock forecasting pipeline). Going to hack on **Court Date Coach** at Philly Codefest 2025, where we use the Claude API to explain Philly court notices in plain English.
+Currently building **DragonMates** (a Drexel matching platform) and **Market Pulse** (an LLM-augmented stock forecasting pipeline). Competing at **Philly Codefest 2025** this weekend with **Court Date Coach** — using the Claude API to explain Philly court notices in plain English.
 
 ---
 
@@ -58,7 +57,7 @@ A matching platform for Drexel students. I own the backend — password security
 ---
 
 ### ⚖️ [Court Date Coach](https://github.com/haripatel788/court-date-coach)
-Built at **Philly Codefest 2025**. Parses Philadelphia court notices and explains them in plain English using the Claude API — making the legal system more accessible.
+Philly Codefest 2025 project. Parses Philadelphia court notices and explains them in plain English using the Claude API — making the legal system more accessible.
 `Claude API` `React` `JavaScript`
 
 ---
