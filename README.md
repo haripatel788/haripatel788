@@ -75,5 +75,5 @@ Built at **Philly Codefest 2025**. Parses Philadelphia court notices and explain
 ## Find Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-haripatel788.github.io-black?style=flat-square&logo=github)](https://haripatel788.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/YOUR-LINKEDIN-HERE)
-[![Email](https://img.shields.io/badge/Email-Say_hi-EA4335?style=flat-square&logo=gmail)](mailto:YOUR-EMAIL-HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/haripatel788)
+[![Email](https://img.shields.io/badge/Email-Say_hi-EA4335?style=flat-square&logo=gmail)](mailto:haririteshpatel@gmail.com)
