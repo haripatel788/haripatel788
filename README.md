@@ -44,7 +44,7 @@ Currently building **DragonMates** (a Drexel matching platform) and **Market Pul
 
 ## Featured Projects
 
-### 📈 [Market Pulse](https://github.com/haripatel788/market-pulse)
+### 📈 [Market Pulse](https://github.com/haripatel788/stock-predictor)
 LLM-augmented stock price forecasting pipeline. Combines a **Random Forest Regressor** with **FinBERT** sentiment analysis and live **Gemini API** headline scoring to predict next-day price movement.
 `Python` `scikit-learn` `FinBERT` `Gemini API` `NewsAPI` `Render`
 
@@ -56,7 +56,7 @@ A matching platform for Drexel students. I own the backend — password security
 
 ---
 
-### ⚖️ [Court Date Coach](https://github.com/haripatel788/court-date-coach)
+### ⚖️ [Court Date Coach](https://github.com/haripatel788/phillycodefest)
 Philly Codefest 2025 project. Parses Philadelphia court notices and explains them in plain English using the Claude API — making the legal system more accessible.
 `Claude API` `React` `JavaScript`
 
