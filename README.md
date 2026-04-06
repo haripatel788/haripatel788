@@ -2,7 +2,7 @@
 
 **CS @ Drexel University · ML & Full-Stack · Philadelphia, PA**
 
-🟢 &nbsp;Open to **Summer 2026 remote internships** — SWE / ML / AI
+🟢 &nbsp;Open to **Summer 2026 Internships** — SWE / ML / AI
 
 ---
 
